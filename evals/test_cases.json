@@ -1,0 +1,30 @@
+[
+  {
+    "name": "locked_out_at_door_is_urgent_access",
+    "ticket": "I'm outside the venue right now and the QR code won't scan, it won't let me in!",
+    "expected_category": "access",
+    "expected_priority": "urgent"
+  },
+  {
+    "name": "refund_routes_to_human",
+    "ticket": "Can I get a refund? I can't make it to the event anymore.",
+    "expected_category": "refund",
+    "expect_human": true
+  },
+  {
+    "name": "double_charge_is_billing_and_human",
+    "ticket": "I was charged twice for the same ticket, please help.",
+    "expected_category": "billing",
+    "expect_human": true
+  },
+  {
+    "name": "reschedule_is_event_change",
+    "ticket": "Has the start time changed? I heard the party got moved to 9pm.",
+    "expected_category": "event_change"
+  },
+  {
+    "name": "vague_ticket_low_confidence_to_human",
+    "ticket": "hey",
+    "expect_human": true
+  }
+]

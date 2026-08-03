@@ -1,0 +1,3 @@
+# Core agent runs with ZERO dependencies in mock mode.
+# Install this only to use real Claude (set ANTHROPIC_API_KEY).
+anthropic>=0.39.0
